@@ -1,7 +1,9 @@
-**Librería JUnit**<br/>
+## **Librería JUnit**<br/>
 
 La librería **JUnit** ,una librería desarrollada para poder probar el funcionamiento de las clases y métodos que componen nuestro programa, y asegurarnos de que se comportan como deben ante distintas situaciones de entrada.<br/>
+<br/>
 El concepto fundamental en estas herramientas es el **caso de prueba** (_test case_), y la **suite** de prueba (_test suite_). Los casos de prueba son clases o módulos que disponen de métodos para probar los métodos de una clase o módulo concreta/o. Así, para cada clase que quisiéramos probar definiríamos su correspondiente clase de caso de prueba. Mediante las suites podemos organizar los casos de prueba, de forma que cada suite agrupa los casos de prueba de módulos que están funcionalmente relacionados.<br/>
+<br/>
 **Veamos un ejemplo practico:<br/>**
 
 
@@ -31,21 +33,20 @@ Empresa  | Acciones |Precio|Total|
 
 donde hemos tenido que utilizar el tipo de cambio actual (1€=$1.30) <br/>
 Comenzamos creando una clase para representar cantidades de dinero:<br/>
-`public class Money
-{
-private int cantidad; 
-private String moneda;
-public Money (int cantidad, String moneda){
-this.cantidad = cantidad; this.moneda = moneda;
-}
-public int getCantidad() { 
-return cantidad;
- } 
-public String getMoneda(){ 
-return moneda;	
-}
-}
-`
+    public class Money
+    {
+    private int cantidad; 
+    private String moneda;
+    public Money (int cantidad, String moneda){
+    this.cantidad = cantidad; this.moneda = moneda;
+    }
+    public int getCantidad() { 
+    return cantidad;
+     } 
+    public String getMoneda(){ 
+    return moneda;	
+    }
+    }
 
 Una de las cosas que tendremos que hacer es _sumar cantidades_, por lo que podemos idear un caso de prueba como el siguiente: 
 
